@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Oshudhi (ওষুধী)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="in"><a href="./">Oshudhi <span>ওষুধী</span></a>
+<nav><a href="./">Home</a><a href="privacy.html">Privacy policy</a></nav></div></header>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="muted">Last updated: 25 December 2026</p>
+
+  <p>Oshudhi (ওষুধী) is pharmacy management software. It runs on a computer inside the pharmacy, called the Shop Server. This policy explains what happens to the shop's data, including data from a Google account if the owner connects Google Drive for backups.</p>
+
+  <h2>1. The shop's data stays on the shop's computer</h2>
+  <p>Medicines, stock, sales, customers, dues, suppliers, staff and prescription photos are stored in a database on the Shop Server. We, the makers of Oshudhi, do not run a server that receives this data, and we cannot see it.</p>
+
+  <h2>2. Google Drive backups (optional)</h2>
+  <p>The shop owner can choose to connect the shop's Google account so that Oshudhi saves backup copies to it. If they do:</p>
+  <ul>
+    <li><b>What Oshudhi can reach:</b> only the files Oshudhi itself creates (Google's <code>drive.file</code> permission). It cannot see, read or change any other file in the Drive.</li>
+    <li><b>What it does with them:</b> it creates one folder, "Oshudhi Backups", uploads a backup file to it every night and when the day is closed, lists those files so the owner can restore one, downloads a file when the owner asks to restore it, and deletes the oldest ones so that the last 30 are kept.</li>
+    <li><b>Locked before it leaves the shop:</b> every backup is encrypted on the Shop Server (AES-256) with a passphrase the owner chooses. Nobody can open it without that passphrase, including Google and us.</li>
+    <li><b>Directly between the shop and Google:</b> files go from the Shop Server straight to the owner's Google Drive. They do not pass through any server of ours.</li>
+    <li><b>The sign-in:</b> Oshudhi keeps the Google sign-in (an access token) only on the Shop Server, outside the database, so it is never inside a backup. It reads the account's email address only to show which account is connected.</li>
+    <li><b>Stopping it:</b> pressing "Disconnect" in Oshudhi removes the sign-in from the Shop Server and cancels Oshudhi's access in Google. The owner can also remove access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Backup files already in the Drive stay there until the owner deletes them.</li>
+  </ul>
+  <p>Oshudhi's use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google user data is used only to provide the backups described above. It is not sold, not used for advertising, not shared with anyone else, and not read by people.</p>
+
+  <h2>3. Other optional services the shop can turn on</h2>
+  <ul>
+    <li><b>Reading invoices and prescriptions from photos (AI):</b> only if the owner adds their own AI service key. The photo is then sent to that AI provider to be read.</li>
+    <li><b>PIN reset codes by email or SMS:</b> sent through the shop's own email account or SMS provider, set up by the owner.</li>
+    <li><b>Receipts on WhatsApp:</b> opened on the staff member's own phone; Oshudhi does not send them itself.</li>
+  </ul>
+  <p>Passwords and keys for these services are kept on the Shop Server only, never inside backups, and are not shown back on screen.</p>
+
+  <h2>4. Children</h2>
+  <p>Oshudhi is a tool for pharmacy staff. It is not meant for children.</p>
+
+  <h2>5. Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+  <h2>6. Contact</h2>
+  <p>Questions about this policy: <a href="mailto:tuhin.world@gmail.com">tuhin.world@gmail.com</a></p>
+</main>
+<footer>Oshudhi (ওষুধী) · Made for pharmacies in Bangladesh</footer>
+</body>
+</html>
