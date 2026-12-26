@@ -1,17 +1,14 @@
 {
-  "version": "0.2.0",
-  "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.2.0.exe",
-  "sha256": "76049a824fcee7a75e32e77e04fe0c8f3fa9de5d8199df2aa541d397dd699649",
-  "size": 37410675,
+  "version": "0.2.1",
+  "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.2.1.exe",
+  "sha256": "f5e8f045f46a9bfbaefee201aa8fc3d28b89052850201b89fbed662d9b6511a0",
+  "size": 37416997,
   "notes": [
-    "Medicine search understands Tab/Cap/Syp/E/D, strengths and parts of a name",
-    "Prescriptions: form-aware matching, Bangla dose lines, Can't read it lines",
-    "Expired stock at opening goes straight onto a company claim",
-    "Company claims show days left, soonest first, with a call reminder",
-    "Setup guide: Your suppliers step and a clock check",
-    "One backup passphrase for the shop; Browse… for the backup folder; Google Drive ready to connect",
-    "Upload progress everywhere; loading placeholders on reports",
-    "Install guide for other counters; tabs stay on reload"
+    "Internet time: Oshudhi checks the Shop Server's clock every hour and uses the right time if Windows is wrong",
+    "Shop settings → Date & time: see the clock, and set it by hand when there is no internet",
+    "Clearer clock warnings, with Got it for records saved while the clock was wrong",
+    "The update box shows the full version number",
+    "Dashboard: no How it works link"
   ],
-  "releasedAt": "2026-12-26T06:29:59.026Z"
+  "releasedAt": "2026-12-26T06:52:48.958Z"
 }
