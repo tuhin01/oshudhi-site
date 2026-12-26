@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.2.0.exe",
+  "sha256": "76049a824fcee7a75e32e77e04fe0c8f3fa9de5d8199df2aa541d397dd699649",
+  "size": 37410675,
+  "notes": [
+    "Medicine search understands Tab/Cap/Syp/E/D, strengths and parts of a name",
+    "Prescriptions: form-aware matching, Bangla dose lines, Can't read it lines",
+    "Expired stock at opening goes straight onto a company claim",
+    "Company claims show days left, soonest first, with a call reminder",
+    "Setup guide: Your suppliers step and a clock check",
+    "One backup passphrase for the shop; Browse… for the backup folder; Google Drive ready to connect",
+    "Upload progress everywhere; loading placeholders on reports",
+    "Install guide for other counters; tabs stay on reload"
+  ],
+  "releasedAt": "2026-12-26T06:29:59.026Z"
+}
