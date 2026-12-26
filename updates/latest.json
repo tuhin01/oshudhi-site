@@ -1,17 +1,10 @@
 {
-  "version": "0.3.0",
-  "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.3.0.exe",
-  "sha256": "a26bebf5002a42afacb174c1f3a9627882b9de2c41d51d335494804c1cfd4d37",
-  "size": 37723829,
+  "version": "0.3.1",
+  "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.3.1.exe",
+  "sha256": "a497a1e74e31c137765939dd1dda0fb45d08fd9ca849a3277114f4f4748de3c9",
+  "size": 37728042,
   "notes": [
-    "Products page: diapers, pads, toothpaste, BP machines and more, kept apart from medicines",
-    "A starter list of about 160 common products: press Add on the ones you sell",
-    "Product sizes for diapers, gloves and pads, with lists you can change",
-    "Read new products from a supplier invoice photo",
-    "Racks and shelves can be searched: type B or B3",
-    "Sidebar: Catalogue → Medicines · Products; Incomplete items",
-    "Invoice photo: hover the ⚠ sign to see what to check",
-    "ChatGPT, Claude and Gemini buttons open reliably and copy the photo; the instructions follow when you come back"
+    "Other counters: a hint under ChatGPT, Claude, Gemini and WhatsApp slip buttons shows the one-time browser setting that lets photos and slips be copied there too"
   ],
-  "releasedAt": "2026-12-26T18:18:33.035Z"
+  "releasedAt": "2026-12-26T18:56:09.866Z"
 }
