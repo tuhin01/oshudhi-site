@@ -1,5 +1,8 @@
 {
   "version": "0.5.0",
+  "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.5.0.exe",
+  "sha256": "6a3db4a84316c77c1b50ffd539659bded9b737962f8a9f136806f78ba27396e9",
+  "size": 37833806,
   "notes": [
     "Main panel keeps room for the scrollbar, so pages don’t shift sideways on Windows (e.g. POS Cash ↔ bKash)",
     "Required stops for updates",
@@ -16,10 +19,6 @@
     "Dark theme (Sun/Moon button in the top bar); Google Drive sign-in opens in its own window"
   ],
   "releasedAt": "2026-12-28T06:34:02.093Z",
-  "stop": true,
-  "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.5.0.exe",
-  "sha256": "6a3db4a84316c77c1b50ffd539659bded9b737962f8a9f136806f78ba27396e9",
-  "size": 37833806,
   "releases": [
     {
       "version": "0.5.0",
@@ -43,6 +42,18 @@
       "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.5.0.exe",
       "sha256": "6a3db4a84316c77c1b50ffd539659bded9b737962f8a9f136806f78ba27396e9",
       "size": 37833806
+    },
+    {
+      "version": "0.5.1",
+      "notes": [
+        "Top bar: date and time from the Shop Server's clock (Bangladesh time), on laptops too; owner clicks it for Date & time. POS header no longer has its own clock",
+        "installer/ship.sh: the whole release in one command"
+      ],
+      "releasedAt": "2026-12-28T06:48:46.739Z",
+      "stop": false,
+      "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.5.1.exe",
+      "sha256": "1067487baac6b2608d12bd143c31080daec8cc08f1fd46ad63e386de2f9e3772",
+      "size": 37847233
     }
   ]
 }
