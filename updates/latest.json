@@ -49,11 +49,18 @@
         "Top bar: date and time from the Shop Server's clock (Bangladesh time), on laptops too; owner clicks it for Date & time. POS header no longer has its own clock",
         "installer/ship.sh: the whole release in one command"
       ],
-      "releasedAt": "2026-12-28T06:48:46.739Z",
+      "releasedAt": "2026-12-28T06:48:46.739Z"
+    },
+    {
+      "version": "0.5.2",
+      "notes": [
+        "ship.sh: no website commit and no push; it says what to commit and push in GitHub Desktop"
+      ],
+      "releasedAt": "2026-12-28T06:56:41.539Z",
       "stop": false,
-      "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.5.1.exe",
-      "sha256": "1067487baac6b2608d12bd143c31080daec8cc08f1fd46ad63e386de2f9e3772",
-      "size": 37847233
+      "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.5.2.exe",
+      "sha256": "dc113267496ce15d936bf97802d2720dad06b583eef88494c11cf8980afd941b",
+      "size": 37834939
     }
   ]
 }
