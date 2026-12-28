@@ -63,11 +63,18 @@
       "notes": [
         "Right-click in the Oshudhi app window opens its own menu: Back, Reload, Search medicines, New sale, Copy, screen size and page help"
       ],
-      "releasedAt": "2026-12-28T07:12:16.820Z",
+      "releasedAt": "2026-12-28T07:12:16.820Z"
+    },
+    {
+      "version": "0.5.4",
+      "notes": [
+        "The Oshudhi app window no longer shows web addresses at the bottom when pointing at a menu item or link"
+      ],
+      "releasedAt": "2026-12-28T07:21:02.364Z",
       "stop": false,
-      "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.5.3.exe",
-      "sha256": "aaa361e4bf1e6d6c751c624d4454730f75352f0ff0f6d3221ede32b07bca2a8d",
-      "size": 37841633
+      "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.5.4.exe",
+      "sha256": "5054e405442a1e8789d7fe65164b6521159bfc6da96d5f078d3325a357974e7f",
+      "size": 37835453
     }
   ]
 }
