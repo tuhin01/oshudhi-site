@@ -77,11 +77,18 @@
       "notes": [
         "Shop settings no longer shows an old update message that belongs to a different version"
       ],
-      "releasedAt": "2026-12-28T08:23:34.302Z",
-      "stop": false,
-      "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.5.5.exe",
-      "sha256": "992c67341445976cd9a6e51e1341c2b5abc967da6973b692613438dea5ea8255",
-      "size": 37837459
+      "releasedAt": "2026-12-28T08:23:34.302Z"
+    },
+    {
+      "version": "0.5.6",
+      "notes": [
+        "After Oshudhi is set up fresh on a computer, counters no longer show an old cart or waiting bills from the earlier shop"
+      ],
+      "releasedAt": "2026-12-28T08:46:13.983Z",
+      "stop": true,
+      "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.5.6.exe",
+      "sha256": "774b6b4cbc9990e32c141b3b5417f661d267e2e8ccdb34972679e30356166d6f",
+      "size": 37842801
     }
   ]
 }
