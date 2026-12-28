@@ -1,10 +1,20 @@
 {
-  "version": "0.4.1",
-  "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.4.1.exe",
-  "sha256": "0d7ec027712c3c44f5b00807f7eb7f1d6d8b2b5bf32406dd43339e97e0fbcd11",
-  "size": 37844022,
+  "version": "0.4.2",
+  "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.4.2.exe",
+  "sha256": "0ab2dd3f10f11dd21b979e3ee2b861d5b52757d2f69709895f2ae6b467227673",
+  "size": 37843718,
   "notes": [
-    "Sidebar: links a little closer together, so more fit without scrolling"
+    "Sidebar: links closer together with slightly larger text, so more fit without scrolling",
+    "New sale screen: cleaner top with the counter name, a tidier cart, and waiting bills as small cards that fold away",
+    "bKash, Nagad and Bangla QR: show the shop's QR with the amount, and keep the TrxID or a photo as proof",
+    "Due sales: pick the customer by name or phone, with an optional 'Will pay on' date",
+    "Cancel a sale: a put-back list to tick off as medicines go back on the shelf (also from a phone)",
+    "Doses (1+1+1) for every age in medicine details and Common diseases, with pregnancy, breastfeeding and age tags",
+    "Minimum stock: set it when adding a medicine, or use suggested minimums from the last 30 days of sales",
+    "Pack photo for medicines and products, with View pack image in the details",
+    "Sync from DGDA also reads DGDA's own medicine list, so newly approved brands arrive sooner",
+    "Stock count in boxes too; export the whole catalogue to Excel",
+    "Dark theme (Sun/Moon button in the top bar); Google Drive sign-in opens in its own window"
   ],
-  "releasedAt": "2026-12-28T05:33:26.736Z"
+  "releasedAt": "2026-12-28T05:48:43.745Z"
 }
