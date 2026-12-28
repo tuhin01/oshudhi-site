@@ -134,6 +134,42 @@
       "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.6.0.exe",
       "sha256": "bcc9db04ae96f73da6f619974c178beff5578d27624d54aacf144d0996be12cc",
       "size": 37865945
+    },
+    {
+      "version": "0.6.2",
+      "notes": [
+        "Medicines: choose a generic (popular ones first) to see every company's medicines of it, with what it treats, the dose, side effects and what not to mix it with",
+        "Medicines: inside a generic, filter by type (Tablet, Syrup…) and by company, each with how many there are",
+        "Medicines: typing a generic's name in the search (paracetamol) opens it, the same as choosing it from the list",
+        "Medicines: a Details button on each row, and click a generic or company to see everything of it; buttons to go between Medicines and Common diseases",
+        "Medicine details: a smaller top part, and the picture box itself now adds or opens the pack photo",
+        "Medicine details: the name, photo box and safety tags at the top have more room",
+        "Medicine details: change the MRP right in its box, and Stop stocking this is now under Minimum stock (no more ⋯ button)",
+        "Medicine details: three boxes at the top (MRP, In stock, Minimum stock); the usual shelf is shown just below, under Stock",
+        "Medicine details: clearer MRP, In stock and Minimum stock boxes; stock is green, amber when low, red when out",
+        "Medicine details: drag a pack photo onto the picture box to add it, or onto the photo to replace it",
+        "Medicine details: delete a pack photo with the bin that shows when you hover over it",
+        "Medicines: the generic list no longer gets stuck on Loading; it tries again by itself",
+        "POS: calmer rows in the cart, with just the name, generic, company and warnings; everything else is in Details",
+        "POS: click a medicine's generic in the cart to see every company's medicines of it",
+        "Medicine details: alternate brands show the company under the name, in shorter, even rows that also fit a phone",
+        "Medicine details: a tidier Details section, and the brand's other strengths show how much you have of each",
+        "Common diseases: All common problems is folded until you open it, and a link to a disease goes straight to it",
+        "Medicine details: the usual dose starts with a short line (Adult 1+0+1, after food) for many more medicines, and only for the form it is about",
+        "Links to a common disease always scroll smoothly to it, and opening a medicine, customer or supplier no longer jumps the list to the top",
+        "Medicine database: the usual dose has its own column, and the company is under the medicine's name, as in Common diseases",
+        "Common diseases: medicine rows kept exactly as they were",
+        "Common diseases: the dose sits in the middle of each medicine's row, with stock and price lined up; on phones the text no longer overlaps",
+        "Medicines and Common diseases: Details next to the medicine's name, the tags under it, and the company in its own column",
+        "Common diseases: each medicine lists only brands of that generic (no Esomeprazole under Omeprazole, no Levocetirizine under Cetirizine)",
+        "Medicine database: no price in the list; the MRP is in the medicine's Details",
+        "Medicines and Products: the My shop column lines up on the right"
+      ],
+      "releasedAt": "2026-12-28T18:59:57.145Z",
+      "stop": false,
+      "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.6.2.exe",
+      "sha256": "fde6ff189f5146b07406484d8971fd9f5fced9bf79d78d98c39075952b82b761",
+      "size": 37891023
     }
   ]
 }
