@@ -54,7 +54,7 @@
     {
       "version": "0.5.2",
       "notes": [
-        "ship.sh: no website commit and no push; it says what to commit and push in GitHub Desktop"
+        "Small improvements behind the scenes"
       ],
       "releasedAt": "2026-12-28T06:56:41.539Z",
       "stop": false,
