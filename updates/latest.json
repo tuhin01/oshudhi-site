@@ -70,11 +70,18 @@
       "notes": [
         "The Oshudhi app window no longer shows web addresses at the bottom when pointing at a menu item or link"
       ],
-      "releasedAt": "2026-12-28T07:21:02.364Z",
+      "releasedAt": "2026-12-28T07:21:02.364Z"
+    },
+    {
+      "version": "0.5.5",
+      "notes": [
+        "Shop settings no longer shows an old update message that belongs to a different version"
+      ],
+      "releasedAt": "2026-12-28T08:23:34.302Z",
       "stop": false,
-      "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.5.4.exe",
-      "sha256": "5054e405442a1e8789d7fe65164b6521159bfc6da96d5f078d3325a357974e7f",
-      "size": 37835453
+      "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.5.5.exe",
+      "sha256": "992c67341445976cd9a6e51e1341c2b5abc967da6973b692613438dea5ea8255",
+      "size": 37837459
     }
   ]
 }
