@@ -165,11 +165,23 @@
         "Medicine database: no price in the list; the MRP is in the medicine's Details",
         "Medicines and Products: the My shop column lines up on the right"
       ],
-      "releasedAt": "2026-12-28T18:59:57.145Z",
-      "stop": false,
-      "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.6.2.exe",
-      "sha256": "fde6ff189f5146b07406484d8971fd9f5fced9bf79d78d98c39075952b82b761",
-      "size": 37891023
+      "releasedAt": "2026-12-28T18:59:57.145Z"
+    },
+    {
+      "version": "0.6.3",
+      "notes": [
+        "Medicine details: alternate brands show the full name with strength and form",
+        "POS: clicking a generic opens a small drawer with what it is and your shop's brands in stock, without leaving the bill",
+        "POS: the generic drawer also says who can take it and what to be careful of",
+        "POS: the generic drawer has the usual dose, side effects and cautions, and the diseases it is used in, folded until you click",
+        "AI reading settings: help choosing the monthly limit, with ready numbers, reads a day and the likely cost",
+        "AI reading: the monthly limit is now in taka instead of a number of reads, and you see how much of it is spent"
+      ],
+      "releasedAt": "2026-12-29T06:16:45.278Z",
+      "stop": true,
+      "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.6.3.exe",
+      "sha256": "6a70be66c7cb237793928860ece5bf899fed5224b3155997c778134cf6248574",
+      "size": 37934211
     }
   ]
 }
