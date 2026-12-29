@@ -223,6 +223,17 @@
       "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.7.0.exe",
       "sha256": "a2a84506228457ffe75f6300614c28d5bc28dbe9a4a5a718e206e5ff04ccd112",
       "size": 37978007
+    },
+    {
+      "version": "0.7.1",
+      "notes": [
+        "Receive stock: take the supplier invoice photo with a phone, by scanning a code (no PIN)"
+      ],
+      "releasedAt": "2026-12-29T13:50:13.118Z",
+      "stop": false,
+      "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.7.1.exe",
+      "sha256": "2e0f4c14013c3e5cd9b1c3650efdbd72265680d73e9d81acceccb960afb34ad8",
+      "size": 37971365
     }
   ]
 }
