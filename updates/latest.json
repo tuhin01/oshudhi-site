@@ -182,6 +182,47 @@
       "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.6.3.exe",
       "sha256": "6a70be66c7cb237793928860ece5bf899fed5224b3155997c778134cf6248574",
       "size": 37934211
+    },
+    {
+      "version": "0.7.0",
+      "notes": [
+        "Every button now shows a spinner while it is working",
+        "Busy buttons say \"Please wait...\", and Read with AI is at the top for prescriptions and supplier invoices",
+        "Medicine details: add the medicine itself to the cart",
+        "Medicine details: the brand's other strengths and forms now show price, stock and Add to cart",
+        "Medicine details: other strengths and forms are below the Details box, apart from the alternate brands",
+        "Medicine details: other strengths and forms are folded, with how many are in stock",
+        "Medicine details: \"also available as\" shows only forms that can be swapped",
+        "Medicine details: other strengths of the brand always show, no need to open the list",
+        "Medicine details: other strengths of the brand are right under the alternate brands",
+        "Medicine details: alternate brands stand out in a green box, with how many are in stock",
+        "Medicine details: more space between alternate brands and other strengths",
+        "Medicine details: other strengths of the brand look like a 2nd option after the alternate brands",
+        "Medicine details: other strengths of the brand are no longer called a 2nd option",
+        "Animal medicines no longer appear anywhere: only medicines for people",
+        "POS no longer asks the patient about another brand when there is none in stock",
+        "POS now tells you where a medicine went when you remove it and note it to order",
+        "Tick all medicines on a bill at once in POS",
+        "Safer pregnancy, breastfeeding and age tags, and you can set them yourself",
+        "Opening stock gives you a list with your medicines already filled in",
+        "Change the dose of a medicine, and set your own ages like 6 to 12",
+        "Change a dose by tapping the numbers: morning, noon and night",
+        "Add another age offers only ages that have no dose yet",
+        "Mark a medicine Safe in pregnancy or while breastfeeding",
+        "Edit or delete any medicine or product, and choose its alternate brands yourself",
+        "Add many medicines: a wider window with two columns",
+        "Adding a medicine: a misspelt generic name is caught, with \"Did you mean\"",
+        "Add a medicine from photos of its packet: take them with a phone, and the app fills the form",
+        "Packet photos: up to 6 sides, pick which one is the medicine's picture, and check an edit side by side",
+        "Add medicine has its own page, with a live preview of how its details will look",
+        "Prices of syrups, creams and injections say per bottle, tube or vial, and Add medicine explains it",
+        "What does the customer say: more saved AI answers, also for shops without AI"
+      ],
+      "releasedAt": "2026-12-29T11:26:38.118Z",
+      "stop": true,
+      "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.7.0.exe",
+      "sha256": "a2a84506228457ffe75f6300614c28d5bc28dbe9a4a5a718e206e5ff04ccd112",
+      "size": 37978007
     }
   ]
 }
