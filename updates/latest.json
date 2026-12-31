@@ -313,11 +313,18 @@
         "Polish generic info and remove POS mockups",
         "What does the customer say: more saved AI answers, also for shops without AI"
       ],
-      "releasedAt": "2026-12-31T06:49:06.604Z",
+      "releasedAt": "2026-12-31T06:49:06.604Z"
+    },
+    {
+      "version": "0.8.2",
+      "notes": [
+        "Add comment to UseEdit component"
+      ],
+      "releasedAt": "2026-12-31T07:30:20.460Z",
       "stop": false,
-      "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.8.1.exe",
-      "sha256": "bdc1132b3d2505feba8bd6c041a4f9e6e21590f702ca262bdd17433053bd58fc",
-      "size": 38024001
+      "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.8.2.exe",
+      "sha256": "bd39c7265aaeb29c7099912d6b906c17971b2d1fd0195fc1c089a82204d45ef0",
+      "size": 38016385
     }
   ]
 }
