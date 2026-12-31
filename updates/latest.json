@@ -306,6 +306,18 @@
       "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.8.0.exe",
       "sha256": "7f653acf41e18df8dd0e0732a874c8f03c1366402b15e39f8c73104bd4713d2c",
       "size": 38019442
+    },
+    {
+      "version": "0.8.1",
+      "notes": [
+        "Polish generic info and remove POS mockups",
+        "What does the customer say: more saved AI answers, also for shops without AI"
+      ],
+      "releasedAt": "2026-12-31T06:49:06.604Z",
+      "stop": false,
+      "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.8.1.exe",
+      "sha256": "bdc1132b3d2505feba8bd6c041a4f9e6e21590f702ca262bdd17433053bd58fc",
+      "size": 38024001
     }
   ]
 }
