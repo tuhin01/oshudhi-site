@@ -320,11 +320,18 @@
       "notes": [
         "Add comment to UseEdit component"
       ],
-      "releasedAt": "2026-12-31T07:30:20.460Z",
+      "releasedAt": "2026-12-31T07:30:20.460Z"
+    },
+    {
+      "version": "0.8.3",
+      "notes": [
+        "Improve Bengali font support"
+      ],
+      "releasedAt": "2026-12-31T09:34:10.490Z",
       "stop": false,
-      "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.8.2.exe",
-      "sha256": "bd39c7265aaeb29c7099912d6b906c17971b2d1fd0195fc1c089a82204d45ef0",
-      "size": 38016385
+      "url": "https://tuhin01.github.io/oshudhi-site/updates/Oshudhi-Setup-0.8.3.exe",
+      "sha256": "b460d718d060cb7aeda33a2ad2b1ae63ff5e055f1262495df0ebc987c713b106",
+      "size": 38046450
     }
   ]
 }
